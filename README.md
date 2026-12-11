@@ -15,6 +15,7 @@ La municipalidad es un caso de estudio: su nombre se reserva y todos los usuario
 
 - 14 de 14 pruebas cumplidas.
 - En 18 cortes de energía, el corte más largo de un servicio fue de 100,1 s (meta: 120 s).
+- Los traslados planificados interrumpieron cada servicio 25,7 s como máximo.
 - El sistema de trámite respondió en 215 ms o menos con 50 usuarios simulados.
 - No se demostró la disponibilidad de 99,5 %, que exige medir durante un mes.
 
