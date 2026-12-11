@@ -1,0 +1,15 @@
+@page "{id:int}"
+@model DetalleModel
+@{ var e = Model.Exp!; ViewData["Title"] = e.Numero; }
+<div class="titulo"><div><h1>@e.Numero <span class="est e@(Array.IndexOf(Repositorio.Estados, e.Estado))">@e.Estado</span></h1><p>@e.Asunto</p></div><a class="btn sec" href="/">Volver</a></div>
+<div class="dos"><div>
+<section class="tarjeta"><h2>Datos</h2><dl><dt>Solicitante</dt><dd>@e.Solicitante</dd><dt>DNI o RUC</dt><dd>@e.Documento</dd><dt>Folios</dt><dd>@e.Folios</dd><dt>Área actual</dt><dd>@e.Area</dd><dt>Ingreso</dt><dd>@e.Ingreso.ToString("dd/MM/yyyy HH:mm")</dd><dt>Documento</dt><dd>@if (e.Adjunto is null) { <text>Sin PDF adjunto</text> } else { <a href="/adjunto/@e.Id">@e.Adjunto</a> }</dd></dl></section>
+<section class="tarjeta"><h2>Historial</h2><ol class="hist">@foreach (var m in Model.Historial) { <li><b>@(m.Tipo == "Estado" ? "Cambio de estado" : m.Tipo)</b><time>@m.Fecha.ToString("dd/MM/yyyy HH:mm")</time><div>@if (m.Tipo == "Derivación") { <text>De @m.Origen a @m.Destino</text> } else if (m.Tipo == "Estado") { <text>@m.Estado, en @m.Destino</text> } else { <text>@m.Destino</text> }</div>@if (m.Observacion is not null) { <small>@m.Observacion</small> }</li> }</ol></section>
+</div><div>
+<form class="tarjeta campos uno" method="post" asp-page-handler="Derivar"><h2>Derivar a otra área</h2>
+<label>Área de destino<select name="destino" required><option value="">Seleccione</option>@foreach (var a in Model.Areas.Where(a => a.Id != e.IdArea)) { <option value="@a.Id">@a.Nombre</option> }</select></label>
+<label>Observación<input name="obs" maxlength="300"></label><button class="btn">Derivar</button></form>
+<form class="tarjeta campos uno" method="post" asp-page-handler="Estado"><h2>Cambiar estado</h2>
+<label>Nuevo estado<select name="estado" required><option value="">Seleccione</option>@foreach (var s in Repositorio.Estados.Where(s => s != e.Estado && s != "Registrado" && s != "Derivado")) { <option>@s</option> }</select></label>
+<label>Observación<input name="obs" maxlength="300"></label><button class="btn">Guardar estado</button></form>
+</div></div>

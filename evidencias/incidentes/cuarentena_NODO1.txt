@@ -1,0 +1,11 @@
+QuarantineThreshold : 3
+QuarantineDuration  : 7200
+antes: Down Quarantined
+Name  State StatusInformation
+----  ----- -----------------
+NODO1  Down            Normal
+NODO2    Up            Normal
+NODO3    Up            Normal
+NODO4    Up            Normal
+NODO5    Up            Normal
+NODO6    Up            Normal

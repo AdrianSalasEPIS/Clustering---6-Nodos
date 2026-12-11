@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#0f5e49"/>
+  <rect x="3" y="4" width="26" height="9" rx="2" fill="#f3b229"/>
+  <text x="16" y="11.6" text-anchor="middle" font-family="Georgia, serif"
+        font-size="8.5" font-weight="700" fill="#0b4436">M</text>
+  <path d="M3 27 L10 18 L15 24 L21 15 L29 25 V29 H3 Z" fill="#f6c453"/>
+</svg>

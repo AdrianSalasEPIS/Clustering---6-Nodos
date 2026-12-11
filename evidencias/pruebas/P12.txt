@@ -1,0 +1,16 @@
+P-12  VPN de administradores   11/12/2026 10:15:19
+IP del tunel: 172.30.99.2
+ruta 172.30.99.255/32 por OpenVPN Data Channel Offload
+ruta 172.30.99.2/32 por OpenVPN Data Channel Offload
+ruta 172.30.99.0/24 por OpenVPN Data Channel Offload
+ruta 172.30.50.0/24 por OpenVPN Data Channel Offload
+Consola de pfSense             172.30.50.1     443  debe abrir    -> ABIERTO
+Equipo de administracion       172.30.50.5    3389  debe abrir    -> ABIERTO
+Archivos                       172.30.10.21    445  debe bloquear -> BLOQUEADO
+Tramite                        172.30.10.22     80  debe bloquear -> BLOQUEADO
+Base de datos                  172.30.10.23   1433  debe bloquear -> BLOQUEADO
+Almacenamiento                 172.30.40.10   3260  debe bloquear -> BLOQUEADO
+Gestion, puerto no autorizado  172.30.50.5     445  debe bloquear -> BLOQUEADO
+Dec 11 10:11:28 FW-MUNI radiusd[89236]: (0) Login incorrect (Failed retrieving values required to evaluate condition): [adm.clu] (from client openvpn port 1194 cli 192.168.250.2:1194) 
+Dec 11 10:13:51 FW-MUNI radiusd[89236]: (1) Login OK: [adm.clu] (from client openvpn port 1194 cli 192.168.250.2:1194) 
+Dec 11 10:15:21 FW-MUNI openvpn[21324]: MANAGEMENT: Client disconnected

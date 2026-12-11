@@ -1,0 +1,13 @@
+@page
+@model NuevoModel
+@{ ViewData["Title"] = "Nuevo expediente"; }
+<div class="titulo"><div><h1>Nuevo expediente</h1><p>Ingresa por mesa de partes, en el área de Trámite Documentario.</p></div></div>
+<form class="tarjeta campos" method="post" enctype="multipart/form-data">
+  <div asp-validation-summary="All" class="error"></div>
+  <label>Solicitante<input asp-for="D.Solicitante" required maxlength="120"></label>
+  <label>DNI o RUC<input asp-for="D.Documento" required pattern="\d{8}|\d{11}" title="8 dígitos (DNI) u 11 (RUC)" inputmode="numeric"></label>
+  <label class="ancho">Asunto<input asp-for="D.Asunto" required maxlength="200"></label>
+  <label>Folios<input asp-for="D.Folios" type="number" min="1" max="9999" required></label>
+  <label>Documento escaneado (PDF, máximo 10 MB, opcional)<input asp-for="Pdf" type="file" accept="application/pdf,.pdf"></label>
+  <div class="ancho"><button class="btn">Registrar expediente</button><a class="btn sec" href="/">Cancelar</a></div>
+</form>

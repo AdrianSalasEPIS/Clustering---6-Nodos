@@ -1,0 +1,22 @@
+P14  inicio 11/12/2026 09:39:27
+summary =   4148 in 00:02:58 =   23.4/s Avg:     7 Min:     1 Max:   215 Err:     0 (0.00%)
+summary +     59 in 00:00:02 =   24.9/s Avg:     7 Min:     4 Max:    23 Err:     0 (0.00%) Active: 0 Started: 50 Finished: 50
+summary =   4207 in 00:03:00 =   23.4/s Avg:     7 Min:     1 Max:   215 Err:     0 (0.00%)
+... end of run
+Tramite: lista: 1070 peticiones, errores 0, promedio 9 ms, p95 17 ms, maximo 215 ms
+Tramite: buscar: 1057 peticiones, errores 0, promedio 8 ms, p95 13 ms, maximo 42 ms
+Tramite: detalle: 1045 peticiones, errores 0, promedio 8 ms, p95 14 ms, maximo 109 ms
+Intranet: inicio: 1035 peticiones, errores 0, promedio 5 ms, p95 7 ms, maximo 40 ms
+archivo 10 MB, lectura 1 : 0.28 s
+archivo 10 MB, lectura 2 : 0.32 s
+archivo 10 MB, lectura 3 : 0.21 s
+archivo 10 MB, lectura 4 : 0.12 s
+archivo 10 MB, lectura 5 : 0.25 s
+NODO3 CPU promedio 1 %, maximo 9 %
+NODO1 CPU promedio 2 %, maximo 14 %
+NODO2 CPU promedio 2 %, maximo 7 %
+NODO6 CPU promedio 0 %, maximo 1 %
+NODO5 CPU promedio 0 %, maximo 1 %
+NODO4 CPU promedio 0 %, maximo 3 %
+
+fin 09:42:34

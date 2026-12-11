@@ -1,0 +1,14 @@
+@page
+@model IndexModel
+@{ ViewData["Title"] = "Expedientes"; }
+<div class="titulo"><div><h1>Expedientes</h1><p>Busque por número, solicitante, documento o asunto.</p></div><a class="btn" href="/Nuevo">Nuevo expediente</a></div>
+<div class="resumen">@foreach (var (e, n) in Model.Resumen) { <a href="/?estado=@Uri.EscapeDataString(e)" class="@(Model.Estado == e ? "on" : "")"><b>@n</b>@e</a> }</div>
+<form class="tarjeta filtros" method="get">
+  <label>Buscar<input name="texto" value="@Model.Texto" maxlength="100" placeholder="Ejemplo: EXP-2026-00012, licencia"></label>
+  <label>Área actual<select name="area" asp-for="Area" asp-items="@(new Microsoft.AspNetCore.Mvc.Rendering.SelectList(Model.Areas, "Id", "Nombre"))"><option value="">Todas</option></select></label>
+  <label>Estado<select name="estado" asp-for="Estado" asp-items="@(new Microsoft.AspNetCore.Mvc.Rendering.SelectList(Repositorio.Estados))"><option value="">Todos</option></select></label>
+  <button class="btn">Buscar</button><a class="btn sec" href="/">Limpiar</a>
+</form>
+<div class="tarjeta"><table><thead><tr><th>Número</th><th>Solicitante</th><th>Asunto</th><th>Área actual</th><th>Estado</th><th>Ingreso</th></tr></thead><tbody>
+@foreach (var e in Model.Lista) { <tr><td><a class="num" href="/Detalle/@e.Id">@e.Numero</a></td><td>@e.Solicitante</td><td>@e.Asunto</td><td>@e.Area</td><td><span class="est e@(Array.IndexOf(Repositorio.Estados, e.Estado))">@e.Estado</span></td><td class="f">@e.Ingreso.ToString("dd/MM/yyyy HH:mm")</td></tr> }
+</tbody></table>@if (Model.Lista.Count == 0) { <p class="vacio">No hay expedientes con ese criterio.</p> }<p class="pie-t">@Model.Lista.Count resultado(s)</p></div>

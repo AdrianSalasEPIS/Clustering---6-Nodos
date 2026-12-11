@@ -1,0 +1,67 @@
+NODO3 True
+NODO4 True
+1:51:13 AM instalando SQL en NODO3
+SQL Server 2022 transmits information about your installation experience, as well as other usage and performance data, to Microsoft to help improve the product. To learn more about SQL Server 2022 data processing and privacy controls, please see the Privacy Statement.
+Microsoft (R) SQL Server 2022 16.00.1000.06
+
+Copyright (c) 2022 Microsoft.  All rights reserved.
+
+
+codigo 0
+Overall summary:
+  Final result:                  Passed
+  Exit code (Decimal):           0
+  Start time:                    2026-12-11 01:51:23
+  End time:                      2026-12-11 02:06:26
+  Requested action:              InstallFailoverCluster
+
+Cluster properties:
+  Machine name: NODO3
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+
+  Machine name: NODO6
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+
+  Machine name: NODO4
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+
+  Machine name: NODO1
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+
+  Machine name: NODO2
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+
+  Machine name: NODO5
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+
+Machine Properties:
+  Machine name:                  NODO3
+  Machine processor count:       2
+  OS version:                    Microsoft Windows Server 2022 Standard Evaluation - ServerCore (10.0.20348)
+  OS service pack:               
+  OS region:                     PerA§
+  OS language:                   English (United States)
+  OS architecture:               x64
+  Process architecture:          64 Bit
+  OS clustered:                  Yes
+
+Product features discovered:
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+
+Package properties:
+  Description:                   Microsoft SQL Server 2022 
+  ProductName:                   SQL Server 2022
+  Type:                          RTM
+  Version:                       16
+2:07:06 AM listo NODO3
+
+Name              OwnerNode  State
+----              ---------  -----
+ARCHIVOS          NODO1     Online
+Available Storage NODO3     Online
+Cluster Group     NODO4     Online
+DHCPMUNI          NODO5     Online
+SQLMUNI           NODO3     Online
+
+
+FIN

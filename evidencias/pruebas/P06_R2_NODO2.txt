@@ -1,0 +1,24 @@
+Ronda 2, NODO2, 11/12/2026 07:09:02
+sin energia a las 07:09:28
+Midiendo ARCHIVOS, TRAMITE, SQL, INTRANET, DHCP, IMPRESION durante 150 s. Provoque la falla ahora.
+
+Servicio  Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+--------  --------- -------- -------- -----    -----    ---------        
+ARCHIVOS        149        0        0                   CUMPLE (<= 120 s)
+TRAMITE         117        8     40.7 07:09:29 07:10:09 CUMPLE (<= 120 s)
+SQL             117        8     40.6 07:09:29 07:10:09 CUMPLE (<= 120 s)
+INTRANET        149        0        0                   CUMPLE (<= 120 s)
+DHCP            149        0        0                   CUMPLE (<= 120 s)
+IMPRESION       149        0        0                   CUMPLE (<= 120 s)
+
+
+ARCHIVOS en NODO1: Online
+DHCPMUNI en NODO5: Online
+IMPRESION en NODO6: Online
+intranet en NODO4: Online
+SQLMUNI en NODO3: Online
+tramite en NODO3: Online
+CPU: NODO3 1%, NODO1 29%, NODO6 2%, NODO5 0%, NODO4 0%
+NODO2 de regreso: Up
+reingreso en 63 s
+

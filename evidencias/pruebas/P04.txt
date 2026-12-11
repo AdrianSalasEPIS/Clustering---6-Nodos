@@ -1,0 +1,16 @@
+P04  inicio 11/12/2026 05:49:42
+muni\carlos.mamani
+trabajos recibidos en la impresora:
+2026-12-11T02:40:47,RENTAS,172.30.10.16,42124
+2026-12-11T05:50:05,RENTAS,172.30.10.16,47951
+registro de \\IMPRESION (evento 307):
+
+
+TimeCreated : 11/12/2026 05:50:05
+Message     : Document 2, Print Document owned by carlos.mamani on CLIENTE01 was printed on RENTAS through port IMP-RENTAS.  Size in bytes: 66341. Pages printed: 1. No user action is 
+              required.
+
+
+
+
+fin 05:50:32

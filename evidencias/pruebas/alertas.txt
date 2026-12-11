@@ -1,0 +1,243 @@
+2026-12-11T03:04:13 Cambio de estado | Rol ARCHIVOS: Online en NODO1 -> Online en NODO2
+Hora: 11/12/2026 03:04:13
+2026-12-11T03:04:27 ALERTA: caida detectada | Nodo NODO1: Up -> Down
+Hora: 11/12/2026 03:04:27
+2026-12-11T03:07:34 Cambio de estado | Nodo NODO1: Down -> Up
+Hora: 11/12/2026 03:07:33
+2026-12-11T03:08:23 Cambio de estado | Rol ARCHIVOS: Online en NODO2 -> Online en NODO1
+Hora: 11/12/2026 03:08:23
+2026-12-11T03:09:08 ALERTA: caida detectada | Nodo NODO2: Up -> Down
+Rol tramite: Online en NODO2 -> Online en NODO3
+Hora: 11/12/2026 03:09:08
+2026-12-11T03:31:08 ALERTA: el cluster no responde | Check the spelling of the cluster name. Otherwise, there might be a problem with your network. Make sure the cluster nodes are turned on and connected to the network or contact your network administrator.
+2026-12-11T03:40:04 El cluster vuelve a responder | Sin respuesta durante 190 s aprox.
+2026-12-11T03:40:22 Cambio de estado | Rol SQLMUNI: Pending en NODO3 -> Online en NODO3
+Hora: 11/12/2026 03:40:22
+2026-12-11T03:44:06 ALERTA: caida detectada | Nodo NODO6: Joining -> Down
+Hora: 11/12/2026 03:44:06
+2026-12-11T03:49:02 ALERTA: caida detectada | Nodo NODO5: Up -> Down
+Hora: 11/12/2026 03:48:52
+2026-12-11T04:57:51 Cambio de estado | Rol IMPRESION: Pending en NODO6 -> Online en NODO6
+Rol tramite: Pending en NODO3 -> Online en NODO3
+Hora: 11/12/2026 04:57:51
+2026-12-11T04:58:04 Cambio de estado | Rol DHCPMUNI: Pending en NODO6 -> Online en NODO6
+Rol intranet: Pending en NODO6 -> Online en NODO6
+Rol SQLMUNI: Pending en NODO3 -> Online en NODO3
+Hora: 11/12/2026 04:58:04
+2026-12-11T05:00:40 Cambio de estado | Nodo NODO1: Down -> Up
+Hora: 11/12/2026 05:00:40
+2026-12-11T05:03:13 Cambio de estado | Nodo NODO5: Down -> Up
+Hora: 11/12/2026 05:03:13
+2026-12-11T05:03:44 Cambio de estado | Nodo NODO2: Down -> Up
+Hora: 11/12/2026 05:03:44
+2026-12-11T05:03:54 Cambio de estado | Nodo NODO4: Down -> Up
+Hora: 11/12/2026 05:03:54
+2026-12-11T05:04:05 Cambio de estado | Rol ARCHIVOS: Online en NODO3 -> Online en NODO1
+Hora: 11/12/2026 05:04:05
+2026-12-11T05:04:15 Cambio de estado | Rol tramite: Online en NODO3 -> Online en NODO2
+Hora: 11/12/2026 05:04:15
+2026-12-11T05:04:25 Cambio de estado | Rol intranet: Online en NODO6 -> Online en NODO4
+Hora: 11/12/2026 05:04:25
+2026-12-11T05:04:35 Cambio de estado | Rol DHCPMUNI: Online en NODO6 -> Online en NODO5
+Hora: 11/12/2026 05:04:35
+2026-12-11T05:06:48 ALERTA: caida detectada | Nodo NODO5: Up -> Down
+Rol DHCPMUNI: Online en NODO5 -> Online en NODO6
+Hora: 11/12/2026 05:06:47
+2026-12-11T05:07:33 Cambio de estado | Nodo NODO5: Down -> Up
+Hora: 11/12/2026 05:07:33
+2026-12-11T05:21:49 Cambio de estado | Rol DHCPMUNI: Online en NODO6 -> Online en NODO5
+Hora: 11/12/2026 05:21:49
+2026-12-11T05:51:12 Cambio de estado | Rol ARCHIVOS: Online en NODO1 -> Online en NODO2
+Hora: 11/12/2026 05:51:11
+2026-12-11T05:52:44 Cambio de estado | Rol ARCHIVOS: Online en NODO2 -> Online en NODO1
+Hora: 11/12/2026 05:52:44
+2026-12-11T05:54:25 Cambio de estado | Rol tramite: Online en NODO2 -> Online en NODO3
+Hora: 11/12/2026 05:54:25
+2026-12-11T05:55:58 Cambio de estado | Rol tramite: Online en NODO3 -> Online en NODO2
+Hora: 11/12/2026 05:55:58
+2026-12-11T05:57:51 Cambio de estado | Rol SQLMUNI: Online en NODO3 -> Online en NODO4
+Hora: 11/12/2026 05:57:51
+2026-12-11T05:59:22 Cambio de estado | Rol SQLMUNI: Online en NODO4 -> Online en NODO3
+Hora: 11/12/2026 05:59:22
+2026-12-11T06:00:54 Cambio de estado | Rol intranet: Online en NODO4 -> Online en NODO5
+Hora: 11/12/2026 06:00:54
+2026-12-11T06:02:25 Cambio de estado | Rol intranet: Online en NODO5 -> Online en NODO4
+Hora: 11/12/2026 06:02:25
+2026-12-11T06:03:57 Cambio de estado | Rol DHCPMUNI: Online en NODO5 -> Online en NODO6
+Hora: 11/12/2026 06:03:57
+2026-12-11T06:05:39 Cambio de estado | Rol DHCPMUNI: Online en NODO6 -> Online en NODO5
+Hora: 11/12/2026 06:05:39
+2026-12-11T06:07:10 Cambio de estado | Rol IMPRESION: Online en NODO6 -> Online en NODO1
+Hora: 11/12/2026 06:07:10
+2026-12-11T06:08:42 Cambio de estado | Rol IMPRESION: Online en NODO1 -> Online en NODO6
+Hora: 11/12/2026 06:08:42
+2026-12-11T06:38:45 ALERTA: caida detectada | Nodo NODO1: Up -> Down
+Rol ARCHIVOS: Online en NODO1 -> Online en NODO2
+Hora: 11/12/2026 06:38:45
+2026-12-11T06:41:40 Cambio de estado | Nodo NODO1: Down -> Up
+Hora: 11/12/2026 06:41:40
+2026-12-11T06:42:21 Cambio de estado | Rol ARCHIVOS: Online en NODO2 -> Online en NODO1
+Hora: 11/12/2026 06:42:21
+2026-12-11T06:43:12 ALERTA: caida detectada | Nodo NODO2: Up -> Down
+Rol tramite: Online en NODO2 -> Online en NODO3
+Hora: 11/12/2026 06:43:12
+2026-12-11T06:46:17 Cambio de estado | Nodo NODO2: Down -> Up
+Hora: 11/12/2026 06:46:17
+2026-12-11T06:46:48 Cambio de estado | Rol tramite: Online en NODO3 -> Online en NODO2
+Hora: 11/12/2026 06:46:48
+2026-12-11T06:47:49 ALERTA: caida detectada | Nodo NODO3: Up -> Down
+Rol Cluster Group: Online en NODO3 -> Online en NODO1
+Hora: 11/12/2026 06:47:49
+2026-12-11T06:47:59 Cambio de estado | Rol SQLMUNI: Online en NODO3 -> Online en NODO4
+Hora: 11/12/2026 06:47:59
+2026-12-11T06:50:33 Cambio de estado | Nodo NODO3: Down -> Up
+Hora: 11/12/2026 06:50:33
+2026-12-11T06:51:24 Cambio de estado | Rol SQLMUNI: Online en NODO4 -> Online en NODO3
+Hora: 11/12/2026 06:51:24
+2026-12-11T06:52:21 ALERTA: caida detectada | Nodo NODO4: Up -> Down
+Rol intranet: Online en NODO4 -> Online en NODO5
+Hora: 11/12/2026 06:52:21
+2026-12-11T06:55:15 Cambio de estado | Nodo NODO4: Down -> Up
+Hora: 11/12/2026 06:55:15
+2026-12-11T06:55:46 Cambio de estado | Rol intranet: Online en NODO5 -> Online en NODO4
+Hora: 11/12/2026 06:55:46
+2026-12-11T06:56:39 ALERTA: caida detectada | Nodo NODO5: Up -> Down
+Rol DHCPMUNI: Online en NODO5 -> Online en NODO6
+Hora: 11/12/2026 06:56:39
+2026-12-11T06:59:33 Cambio de estado | Nodo NODO5: Down -> Up
+Hora: 11/12/2026 06:59:33
+2026-12-11T07:00:04 Cambio de estado | Rol DHCPMUNI: Online en NODO6 -> Online en NODO5
+Hora: 11/12/2026 07:00:04
+2026-12-11T07:01:12 ALERTA: caida detectada | Nodo NODO6: Up -> Down
+Rol IMPRESION: Online en NODO6 -> Online en NODO1
+Hora: 11/12/2026 07:01:12
+2026-12-11T07:03:55 Cambio de estado | Nodo NODO6: Down -> Up
+Hora: 11/12/2026 07:03:55
+2026-12-11T07:04:26 Cambio de estado | Rol IMPRESION: Online en NODO1 -> Online en NODO6
+Hora: 11/12/2026 07:04:26
+2026-12-11T07:06:13 ALERTA: caida detectada | Nodo NODO1: Up -> Down
+Rol ARCHIVOS: Online en NODO1 -> Online en NODO2
+Rol Cluster Group: Online en NODO1 -> Online en NODO6
+Hora: 11/12/2026 07:06:13
+2026-12-11T07:08:26 Cambio de estado | Nodo NODO1: Down -> Up
+Hora: 11/12/2026 07:08:26
+2026-12-11T07:09:07 Cambio de estado | Rol ARCHIVOS: Online en NODO2 -> Online en NODO1
+Hora: 11/12/2026 07:09:07
+2026-12-11T07:10:01 ALERTA: caida detectada | Nodo NODO2: Up -> Down
+Rol tramite: Online en NODO2 -> Online en NODO3
+Hora: 11/12/2026 07:10:01
+2026-12-11T07:13:05 Cambio de estado | Nodo NODO2: Down -> Up
+Hora: 11/12/2026 07:13:05
+2026-12-11T07:13:36 Cambio de estado | Rol tramite: Online en NODO3 -> Online en NODO2
+Hora: 11/12/2026 07:13:36
+2026-12-11T07:14:21 ALERTA: caida detectada | Nodo NODO3: Up -> Down
+Hora: 11/12/2026 07:14:21
+2026-12-11T07:14:52 Cambio de estado | Rol SQLMUNI: Online en NODO3 -> Online en NODO4
+Hora: 11/12/2026 07:14:52
+2026-12-11T07:17:26 Cambio de estado | Nodo NODO3: Down -> Up
+Hora: 11/12/2026 07:17:26
+2026-12-11T07:18:17 Cambio de estado | Rol SQLMUNI: Online en NODO4 -> Online en NODO3
+Hora: 11/12/2026 07:18:17
+2026-12-11T07:19:12 ALERTA: caida detectada | Nodo NODO4: Up -> Down
+Rol intranet: Online en NODO4 -> Online en NODO5
+Hora: 11/12/2026 07:19:12
+2026-12-11T07:22:07 Cambio de estado | Nodo NODO4: Down -> Up
+Hora: 11/12/2026 07:22:07
+2026-12-11T07:22:38 Cambio de estado | Rol intranet: Online en NODO5 -> Online en NODO4
+Hora: 11/12/2026 07:22:38
+2026-12-11T07:23:30 ALERTA: caida detectada | Nodo NODO5: Up -> Down
+Hora: 11/12/2026 07:23:30
+2026-12-11T07:23:41 Cambio de estado | Rol DHCPMUNI: Online en NODO5 -> Online en NODO6
+Hora: 11/12/2026 07:23:41
+2026-12-11T07:26:47 Cambio de estado | Nodo NODO5: Down -> Up
+Hora: 11/12/2026 07:26:47
+2026-12-11T07:27:18 Cambio de estado | Rol DHCPMUNI: Online en NODO6 -> Online en NODO5
+Hora: 11/12/2026 07:27:18
+2026-12-11T07:29:07 ALERTA: caida detectada | Nodo NODO6: Up -> Down
+Rol Cluster Group: Online en NODO6 -> Online en NODO5
+Rol IMPRESION: Online en NODO6 -> Online en NODO1
+Hora: 11/12/2026 07:29:07
+2026-12-11T07:30:51 Cambio de estado | Nodo NODO6: Down -> Up
+Hora: 11/12/2026 07:30:51
+2026-12-11T07:31:32 Cambio de estado | Rol IMPRESION: Online en NODO1 -> Online en NODO6
+Hora: 11/12/2026 07:31:32
+2026-12-11T07:32:19 ALERTA: caida detectada | Nodo NODO1: Up -> Down
+Hora: 11/12/2026 07:32:19
+2026-12-11T07:32:29 Cambio de estado | Rol ARCHIVOS: Online en NODO1 -> Online en NODO2
+Hora: 11/12/2026 07:32:29
+2026-12-11T07:44:47 ALERTA: caida detectada | Nodo NODO2: Up -> Down
+Rol ARCHIVOS: Online en NODO2 -> Online en NODO3
+Rol tramite: Online en NODO2 -> Online en NODO3
+Hora: 11/12/2026 07:44:47
+2026-12-11T07:47:00 Cambio de estado | Nodo NODO2: Down -> Up
+Hora: 11/12/2026 07:47:00
+2026-12-11T07:56:40 ALERTA: caida detectada | Nodo NODO3: Up -> Down
+Rol ARCHIVOS: Online en NODO3 -> Online en NODO2
+Rol tramite: Online en NODO3 -> Online en NODO2
+Hora: 11/12/2026 07:56:40
+2026-12-11T07:56:51 Cambio de estado | Rol SQLMUNI: Online en NODO3 -> Online en NODO4
+Hora: 11/12/2026 07:56:51
+2026-12-11T07:59:13 Cambio de estado | Nodo NODO3: Down -> Up
+Hora: 11/12/2026 07:59:13
+2026-12-11T08:08:19 ALERTA: caida detectada | Nodo NODO4: Up -> Down
+Rol intranet: Online en NODO4 -> Online en NODO5
+Hora: 11/12/2026 08:08:19
+2026-12-11T08:09:31 Cambio de estado | Rol SQLMUNI: Online en NODO4 -> Online en NODO3
+Hora: 11/12/2026 08:09:31
+2026-12-11T08:10:32 Cambio de estado | Nodo NODO4: Down -> Up
+Hora: 11/12/2026 08:10:32
+2026-12-11T08:14:18 Cambio de estado | Nodo NODO1: Down -> Up
+Hora: 11/12/2026 08:14:18
+2026-12-11T08:14:39 Cambio de estado | Rol ARCHIVOS: Online en NODO2 -> Online en NODO1
+Hora: 11/12/2026 08:14:39
+2026-12-11T08:14:49 Cambio de estado | Rol intranet: Online en NODO5 -> Online en NODO4
+Hora: 11/12/2026 08:14:49
+2026-12-11T08:15:39 ALERTA: caida detectada | Nodo NODO5: Up -> Down
+Hora: 11/12/2026 08:15:39
+2026-12-11T08:15:49 Cambio de estado | Rol Cluster Group: Online en NODO5 -> Online en NODO1
+Rol DHCPMUNI: Online en NODO5 -> Online en NODO6
+Hora: 11/12/2026 08:15:49
+2026-12-11T08:27:24 ALERTA: caida detectada | Nodo NODO6: Up -> Down
+Hora: 11/12/2026 08:27:24
+2026-12-11T08:27:35 Cambio de estado | Rol DHCPMUNI: Online en NODO6 -> Online en NODO1
+Rol IMPRESION: Online en NODO6 -> Online en NODO1
+Hora: 11/12/2026 08:27:35
+2026-12-11T08:30:18 Cambio de estado | Nodo NODO6: Down -> Up
+Hora: 11/12/2026 08:30:18
+2026-12-11T08:30:48 Cambio de estado | Rol IMPRESION: Online en NODO1 -> Online en NODO6
+Hora: 11/12/2026 08:30:48
+2026-12-11T08:38:42 Cambio de estado | Nodo NODO5: Down -> Up
+Hora: 11/12/2026 08:38:41
+2026-12-11T08:39:06 Cambio de estado | Rol DHCPMUNI: Online en NODO1 -> Online en NODO5
+Hora: 11/12/2026 08:39:06
+2026-12-11T08:39:59 ALERTA: caida detectada | Rol tramite: Online en NODO2 -> Offline en NODO2
+Hora: 11/12/2026 08:39:59
+2026-12-11T08:40:09 Cambio de estado | Rol tramite: Offline en NODO2 -> Online en NODO2
+Hora: 11/12/2026 08:40:09
+2026-12-11T10:19:24 Cambio de estado | Rol ARCHIVOS: Online en NODO1 -> Online en NODO2
+Rol Cluster Group: Online en NODO1 -> Online en NODO3
+Rol DHCPMUNI: Online en NODO5 -> Online en NODO6
+Rol IMPRESION: Online en NODO6 -> Online en NODO1
+Hora: 11/12/2026 10:19:24
+2026-12-11T10:19:35 Cambio de estado | Rol SQLMUNI: Online en NODO3 -> Online en NODO4
+Hora: 11/12/2026 10:19:35
+2026-12-11T10:21:47 Cambio de estado | Rol ARCHIVOS: Online en NODO2 -> Online en NODO1
+Hora: 11/12/2026 10:21:47
+2026-12-11T10:22:07 Cambio de estado | Rol SQLMUNI: Online en NODO4 -> Online en NODO3
+Hora: 11/12/2026 10:22:07
+2026-12-11T10:22:17 Cambio de estado | Rol DHCPMUNI: Online en NODO6 -> Online en NODO5
+Hora: 11/12/2026 10:22:17
+2026-12-11T10:22:28 Cambio de estado | Rol IMPRESION: Online en NODO1 -> Online en NODO6
+Hora: 11/12/2026 10:22:28
+2026-12-11T10:53:18 ALERTA: caida detectada | Nodo NODO4: Up -> Down
+Hora: 11/12/2026 10:53:17
+2026-12-11T10:53:24 correo enviado
+2026-12-11T10:53:34 Cambio de estado | Rol intranet: Online en NODO4 -> Online en NODO5
+Hora: 11/12/2026 10:53:34
+2026-12-11T10:53:36 correo enviado
+2026-12-11T10:55:18 Cambio de estado | Nodo NODO4: Down -> Up
+Hora: 11/12/2026 10:55:18
+2026-12-11T10:55:21 correo enviado
+2026-12-11T10:55:41 Cambio de estado | Rol intranet: Online en NODO5 -> Online en NODO4
+Hora: 11/12/2026 10:55:41
+2026-12-11T10:55:43 correo enviado

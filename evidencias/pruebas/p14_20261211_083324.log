@@ -1,0 +1,166 @@
+2026-12-11 08:33:30,022 INFO o.a.j.u.JMeterUtils: Setting Locale to en_US
+2026-12-11 08:33:30,071 INFO o.a.j.JMeter: Loading user properties from: V:\HERR\jmeter\apache-jmeter-5.6.3\bin\user.properties
+2026-12-11 08:33:30,071 INFO o.a.j.JMeter: Loading system properties from: V:\HERR\jmeter\apache-jmeter-5.6.3\bin\system.properties
+2026-12-11 08:33:30,100 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-11 08:33:30,100 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-11 08:33:30,100 INFO o.a.j.JMeter: java.version=21.0.13.1
+2026-12-11 08:33:30,100 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-12-11 08:33:30,100 INFO o.a.j.JMeter: os.name=Windows Server 2022
+2026-12-11 08:33:30,100 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-11 08:33:30,100 INFO o.a.j.JMeter: os.version=10.0
+2026-12-11 08:33:30,100 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-12-11 08:33:30,100 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-11 08:33:30,100 INFO o.a.j.JMeter: Max memory     =805306368
+2026-12-11 08:33:30,100 INFO o.a.j.JMeter: Available Processors =4
+2026-12-11 08:33:30,131 INFO o.a.j.JMeter: Default Locale=English (United States)
+2026-12-11 08:33:30,131 INFO o.a.j.JMeter: JMeter  Locale=English (United States)
+2026-12-11 08:33:30,131 INFO o.a.j.JMeter: JMeterHome=V:\HERR\jmeter\apache-jmeter-5.6.3
+2026-12-11 08:33:30,131 INFO o.a.j.JMeter: user.dir  =C:\ops
+2026-12-11 08:33:30,131 INFO o.a.j.JMeter: PWD       =C:\ops
+2026-12-11 08:33:30,162 INFO o.a.j.JMeter: IP: 10.0.0.4 Name: HOSTCLU FullName: HOSTCLU.sjrudlwr2nfe3aim4tmcxxo34e.sclx.internal.cloudapp.net
+2026-12-11 08:33:30,225 INFO o.a.j.s.FileServer: Default base='C:\ops'
+2026-12-11 08:33:30,225 INFO o.a.j.s.FileServer: Set new base='C:\ops'
+2026-12-11 08:33:31,178 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-11 08:33:31,350 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-11 08:33:31,365 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-11 08:33:31,381 INFO o.a.j.s.SaveService: Loading file: C:\ops\P14_carga_50_usuarios.jmx
+2026-12-11 08:33:31,756 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-11 08:33:31,756 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-11 08:33:31,756 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-11 08:33:31,756 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-11 08:33:31,756 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-11 08:33:31,756 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-11 08:33:31,834 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-11 08:33:31,896 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-11 08:33:31,896 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-11 08:33:31,896 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-11 08:33:31,905 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-11 08:33:31,905 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-11 08:33:32,239 INFO o.a.j.JMeter: Running test (1796996012239)
+2026-12-11 08:33:32,285 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : 50 usuarios
+2026-12-11 08:33:32,285 INFO o.a.j.e.StandardJMeterEngine: Starting 50 threads for group 50 usuarios.
+2026-12-11 08:33:32,285 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-11 08:33:32,285 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=50 ramp-up=20 delayedStart=false
+2026-12-11 08:33:32,322 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-1
+2026-12-11 08:33:32,367 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-11 08:33:32,368 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-11 08:33:32,754 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-2
+2026-12-11 08:33:33,108 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-3
+2026-12-11 08:33:33,496 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-4
+2026-12-11 08:33:33,902 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-5
+2026-12-11 08:33:34,350 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-6
+2026-12-11 08:33:34,656 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = HOSTCLU
+2026-12-11 08:33:34,685 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-11 08:33:34,688 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-11 08:33:34,689 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-11 08:33:34,689 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-11 08:33:34,689 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-11 08:33:34,715 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-7
+2026-12-11 08:33:35,100 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-8
+2026-12-11 08:33:35,506 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-9
+2026-12-11 08:33:35,901 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-10
+2026-12-11 08:33:36,300 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-11
+2026-12-11 08:33:36,696 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-12
+2026-12-11 08:33:37,096 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-13
+2026-12-11 08:33:37,506 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-14
+2026-12-11 08:33:37,903 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-15
+2026-12-11 08:33:38,303 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-16
+2026-12-11 08:33:38,698 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-17
+2026-12-11 08:33:39,097 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-18
+2026-12-11 08:33:39,500 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-19
+2026-12-11 08:33:39,898 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-20
+2026-12-11 08:33:40,297 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-21
+2026-12-11 08:33:40,698 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-22
+2026-12-11 08:33:41,107 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-23
+2026-12-11 08:33:41,519 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-24
+2026-12-11 08:33:41,917 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-25
+2026-12-11 08:33:42,318 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-26
+2026-12-11 08:33:42,718 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-27
+2026-12-11 08:33:43,119 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-28
+2026-12-11 08:33:43,523 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-29
+2026-12-11 08:33:43,919 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-30
+2026-12-11 08:33:44,315 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-31
+2026-12-11 08:33:44,718 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-32
+2026-12-11 08:33:45,120 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-33
+2026-12-11 08:33:45,521 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-34
+2026-12-11 08:33:45,920 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-35
+2026-12-11 08:33:46,319 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-36
+2026-12-11 08:33:46,719 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-37
+2026-12-11 08:33:47,120 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-38
+2026-12-11 08:33:47,520 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-39
+2026-12-11 08:33:47,918 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-40
+2026-12-11 08:33:48,320 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-41
+2026-12-11 08:33:48,720 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-42
+2026-12-11 08:33:49,121 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-43
+2026-12-11 08:33:49,519 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-44
+2026-12-11 08:33:49,919 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-45
+2026-12-11 08:33:50,317 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-46
+2026-12-11 08:33:50,712 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-47
+2026-12-11 08:33:51,119 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-48
+2026-12-11 08:33:51,515 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-49
+2026-12-11 08:33:51,915 INFO o.a.j.t.JMeterThread: Thread started: 50 usuarios 1-50
+2026-12-11 08:34:00,044 INFO o.a.j.r.Summariser: summary +    417 in 00:00:28 =   15.0/s Avg:    33 Min:     3 Max:  1405 Err:     0 (0.00%) Active: 50 Started: 50 Finished: 0
+2026-12-11 08:34:30,020 INFO o.a.j.r.Summariser: summary +    741 in 00:00:30 =   24.7/s Avg:    11 Min:     3 Max:   285 Err:     0 (0.00%) Active: 50 Started: 50 Finished: 0
+2026-12-11 08:34:30,021 INFO o.a.j.r.Summariser: summary =   1158 in 00:00:58 =   20.0/s Avg:    18 Min:     3 Max:  1405 Err:     0 (0.00%)
+2026-12-11 08:35:00,061 INFO o.a.j.r.Summariser: summary +    754 in 00:00:30 =   25.1/s Avg:     8 Min:     2 Max:   358 Err:     1 (0.13%) Active: 50 Started: 50 Finished: 0
+2026-12-11 08:35:00,061 INFO o.a.j.r.Summariser: summary =   1912 in 00:01:28 =   21.8/s Avg:    15 Min:     2 Max:  1405 Err:     1 (0.05%)
+2026-12-11 08:35:30,003 INFO o.a.j.r.Summariser: summary +    731 in 00:00:30 =   24.4/s Avg:     7 Min:     2 Max:   153 Err:     0 (0.00%) Active: 50 Started: 50 Finished: 0
+2026-12-11 08:35:30,003 INFO o.a.j.r.Summariser: summary =   2643 in 00:01:58 =   22.4/s Avg:    13 Min:     2 Max:  1405 Err:     1 (0.04%)
+2026-12-11 08:36:00,118 INFO o.a.j.r.Summariser: summary +    766 in 00:00:30 =   25.4/s Avg:     7 Min:     2 Max:    55 Err:     0 (0.00%) Active: 50 Started: 50 Finished: 0
+2026-12-11 08:36:00,119 INFO o.a.j.r.Summariser: summary =   3409 in 00:02:28 =   23.1/s Avg:    11 Min:     2 Max:  1405 Err:     1 (0.03%)
+2026-12-11 08:36:29,620 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-34
+2026-12-11 08:36:29,813 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-32
+2026-12-11 08:36:30,006 INFO o.a.j.r.Summariser: summary +    751 in 00:00:30 =   25.1/s Avg:     7 Min:     2 Max:   163 Err:     0 (0.00%) Active: 48 Started: 50 Finished: 2
+2026-12-11 08:36:30,007 INFO o.a.j.r.Summariser: summary =   4160 in 00:02:58 =   23.4/s Avg:    11 Min:     2 Max:  1405 Err:     1 (0.02%)
+2026-12-11 08:36:30,091 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-17
+2026-12-11 08:36:30,225 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-6
+2026-12-11 08:36:30,349 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-19
+2026-12-11 08:36:30,393 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-5
+2026-12-11 08:36:30,452 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-3
+2026-12-11 08:36:30,700 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-41
+2026-12-11 08:36:30,833 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-37
+2026-12-11 08:36:30,840 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-9
+2026-12-11 08:36:30,854 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-23
+2026-12-11 08:36:30,893 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-44
+2026-12-11 08:36:30,925 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-28
+2026-12-11 08:36:30,943 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-12
+2026-12-11 08:36:30,998 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-39
+2026-12-11 08:36:31,002 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-40
+2026-12-11 08:36:31,117 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-42
+2026-12-11 08:36:31,177 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-49
+2026-12-11 08:36:31,242 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-25
+2026-12-11 08:36:31,246 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-1
+2026-12-11 08:36:31,278 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-14
+2026-12-11 08:36:31,292 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-47
+2026-12-11 08:36:31,305 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-18
+2026-12-11 08:36:31,334 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-7
+2026-12-11 08:36:31,335 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-10
+2026-12-11 08:36:31,422 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-36
+2026-12-11 08:36:31,429 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-30
+2026-12-11 08:36:31,445 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-27
+2026-12-11 08:36:31,461 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-13
+2026-12-11 08:36:31,468 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-26
+2026-12-11 08:36:31,577 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-16
+2026-12-11 08:36:31,610 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-2
+2026-12-11 08:36:31,667 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-8
+2026-12-11 08:36:31,685 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-20
+2026-12-11 08:36:31,695 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-45
+2026-12-11 08:36:31,700 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-43
+2026-12-11 08:36:31,719 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-38
+2026-12-11 08:36:31,830 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-46
+2026-12-11 08:36:31,929 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-50
+2026-12-11 08:36:31,933 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-21
+2026-12-11 08:36:32,005 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-48
+2026-12-11 08:36:32,014 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-15
+2026-12-11 08:36:32,065 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-4
+2026-12-11 08:36:32,079 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-29
+2026-12-11 08:36:32,148 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-35
+2026-12-11 08:36:32,173 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-22
+2026-12-11 08:36:32,231 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-11
+2026-12-11 08:36:32,245 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-24
+2026-12-11 08:36:32,249 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-31
+2026-12-11 08:36:32,360 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: 50 usuarios 1-33
+2026-12-11 08:36:32,360 INFO o.a.j.t.JMeterThread: Thread finished: 50 usuarios 1-33
+2026-12-11 08:36:32,360 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-11 08:36:32,360 INFO o.a.j.r.Summariser: summary +     61 in 00:00:02 =   25.9/s Avg:     6 Min:     2 Max:    17 Err:     0 (0.00%) Active: 0 Started: 50 Finished: 50
+2026-12-11 08:36:32,360 INFO o.a.j.r.Summariser: summary =   4221 in 00:03:00 =   23.4/s Avg:    10 Min:     2 Max:  1405 Err:     1 (0.02%)

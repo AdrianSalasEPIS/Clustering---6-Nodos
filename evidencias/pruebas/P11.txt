@@ -1,0 +1,29 @@
+P11  inicio 11/12/2026 06:09:44
+== archivo
+borrado, existe: False
+version 12/11/2026-07:47
+
+Log of files successfully recovered:
+C:\Windows\Logs\WindowsServerBackup\FileRestore-11-12-2026_11-10-05.log
+
+recuperado identico: True
+G:\Areas\Rentas\LEEME.txt MUNI\GG-Rentas:(I)(M)
+                          BUILTIN\Administrators:(I)(F)
+                          MUNI\Domain Admins:(I)(F)
+segundos: 34
+== tabla
+
+antes
+-----
+   10
+
+
+
+recuperadas
+-----------
+         10
+
+
+segundos: 31
+
+fin 06:10:49

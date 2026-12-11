@@ -1,0 +1,63 @@
+2:07:49 AM agregando NODO4
+SQL Server 2022 transmits information about your installation experience, as well as other usage and performance data, to Microsoft to help improve the product. To learn more about SQL Server 2022 data processing and privacy controls, please see the Privacy Statement.
+Microsoft (R) SQL Server 2022 16.00.1000.06
+
+Copyright (c) 2022 Microsoft.  All rights reserved.
+
+
+codigo 0
+Overall summary:
+  Final result:                  Passed
+  Exit code (Decimal):           0
+  Start time:                    2026-12-11 02:08:17
+  End time:                      2026-12-11 02:19:06
+  Requested action:              AddNode
+
+Cluster properties:
+  Machine name: NODO3
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+  SQL Server 2022      MSSQLSERVER          MSSQL16.MSSQLSERVER            Database Engine Services                                      Developer Edition    16.0.1000.6     Yes        Yes       
+  SQL Server 2022      MSSQLSERVER          MSSQL16.MSSQLSERVER            SQL Server Replication                                        Developer Edition    16.0.1000.6     Yes        Yes       
+  SQL Server 2022      MSSQLSERVER          MSSQL16.MSSQLSERVER            Full-Text and Semantic Extractions for Search                      Developer Edition    16.0.1000.6     Yes        Yes       
+  SQL Server 2022      MSSQLSERVER          MSSQL16.MSSQLSERVER            Data Quality Services                                         Developer Edition    16.0.1000.6     Yes        Yes       
+
+  Machine name: NODO6
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+
+  Machine name: NODO4
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+
+  Machine name: NODO1
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+
+  Machine name: NODO2
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+
+  Machine name: NODO5
+  Product              Instance             Instance ID                    Feature                                  Language             Edition              Version         Clustered  Configured
+
+2:19:20 AM fin NODO4
+Updated object
+Updated object
+Updated object
+Updated object
+
+Expedientes
+-----------
+         25
+
+
+
+nodo  expedientes
+----  -----------
+NODO3          25
+
+
+
+auth_scheme net_transport
+----------- -------------
+NTLM        TCP          
+
+
+2:19:59 AM listo
+FIN

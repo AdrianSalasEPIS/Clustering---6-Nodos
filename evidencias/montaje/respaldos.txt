@@ -1,0 +1,21 @@
+== NAS
+SRV-STORAGE NAS: NAS
+== cuentas
+Cannot find an object with identity: 'DHCP Administrators' under: 'DC=muni,DC=local'.
+    + CategoryInfo          : ObjectNotFound: (DHCP Administrators:ADGroup) [Add-ADGroupMember], A 
+   DIdentityNotFoundException
+    + FullyQualifiedErrorId : ActiveDirectoryCmdlet:Microsoft.ActiveDirectory.Management.ADIdentit 
+   yNotFoundException,Microsoft.ActiveDirectory.Management.Commands.AddADGroupMember
+    + PSComputerName        : SRV-DC
+ 
+SRV-DC listo
+== tareas en los nodos
+NODO3 tarea Ready
+NODO1 tarea Ready
+NODO5 tarea Ready
+NODO4 tarea Ready
+NODO2 tarea Ready
+NODO6 tarea Ready
+== retencion y copia del controlador
+NAS listo
+FIN

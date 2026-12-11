@@ -1,0 +1,828 @@
+Ronda 3, NODO2, 11/12/2026 07:43:48
+sin energia a las 07:44:14
+Midiendo ARCHIVOS, TRAMITE, SQL, INTRANET, DHCP, IMPRESION durante 150 s. Provoque la falla ahora.
+
+Servicio  Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+--------  --------- -------- -------- -----    -----    ---------        
+ARCHIVOS        124        0     26.3 07:44:14 07:44:41 CUMPLE (<= 120 s)
+TRAMITE         119        7       38 07:44:14 07:44:52 CUMPLE (<= 120 s)
+SQL             120        7       38 07:44:14 07:44:52 CUMPLE (<= 120 s)
+INTRANET        149        0        0                   CUMPLE (<= 120 s)
+DHCP            149        0        0                   CUMPLE (<= 120 s)
+IMPRESION       149        0        0                   CUMPLE (<= 120 s)
+
+
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterGroup], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etClusterGroupCommand
+    + PSComputerName        : NODO1
+CPU: NODO3 0%, NODO1 14%, NODO6 1%, NODO5 4%, NODO4 0%
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+The cluster service is not running.  Make sure that the service is running on all nodes in the cluster.
+    There are no more endpoints available from the endpoint mapper
+    + CategoryInfo          : ConnectionError: (:) [Get-ClusterNode], ClusterCmdletException
+    + FullyQualifiedErrorId : ClusterEndpointNotRegistered,Microsoft.FailoverClusters.PowerShell.G    etNodeCommand
+    + PSComputerName        : NODO1
+NODO2 de regreso: 
+reingreso en 529 s
+

@@ -1,0 +1,35 @@
+P03  inicio 11/12/2026 05:49:07
+   DHCP Enabled. . . . . . . . . . . : Yes
+   IPv4 Address. . . . . . . . . . . : 172.30.20.51(Preferred) 
+   Lease Obtained. . . . . . . . . . : viernes, 11 de diciembre de 2026 05:49:16
+   Lease Expires . . . . . . . . . . : sábado, 19 de diciembre de 2026 05:49:15
+   Default Gateway . . . . . . . . . : 172.30.20.1
+   DHCP Server . . . . . . . . . . . : 172.30.10.25
+   DHCPv6 IAID . . . . . . . . . . . : 100668765
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-AD-7F-40-00-15-5D-00-04-19
+   DNS Servers . . . . . . . . . . . : 172.30.10.10
+dentro de 172.30.20.50-172.30.21.250: True
+
+IPAddress    HostName             AddressState LeaseExpiryTime    
+---------    --------             ------------ ---------------    
+172.30.20.50 CLIENTE01.muni.local Active       19/12/2026 01:43:52
+172.30.20.51 CLIENTE01.muni.local Active       19/12/2026 05:49:12
+
+
+
+IPAddress    HostName             AddressState       
+---------    --------             ------------       
+172.30.60.50 IMPRESORAS           ActiveReservation  
+172.30.60.51 IMP-Gerencia         InactiveReservation
+172.30.60.52 IMP-Rentas           InactiveReservation
+172.30.60.53 IMP-Tramite          InactiveReservation
+172.30.60.54 IMP-Logistica        InactiveReservation
+172.30.60.55 IMP-Contabilidad     InactiveReservation
+172.30.60.56 IMP-RRHH             InactiveReservation
+172.30.60.57 IMP-DesarrolloUrbano InactiveReservation
+172.30.60.58 IMP-RegistroCivil    InactiveReservation
+172.30.60.59 IMP-TI               InactiveReservation
+
+
+
+fin 05:49:42

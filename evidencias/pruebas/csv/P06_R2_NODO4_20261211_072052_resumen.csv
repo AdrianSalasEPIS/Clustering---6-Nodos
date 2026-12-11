@@ -1,0 +1,7 @@
+﻿"Servicio","Consultas","Fallidas","CorteSeg","Desde","Hasta","Resultado"
+"ARCHIVOS","149","0","0","","","CUMPLE (<= 120 s)"
+"TRAMITE","149","0","0","","","CUMPLE (<= 120 s)"
+"SQL","149","0","0","","","CUMPLE (<= 120 s)"
+"INTRANET","127","5","28.3","07:18:40","07:19:09","CUMPLE (<= 120 s)"
+"DHCP","147","1","3.1","07:19:06","07:19:09","CUMPLE (<= 120 s)"
+"IMPRESION","148","0","0","","","CUMPLE (<= 120 s)"

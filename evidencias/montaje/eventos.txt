@@ -1,0 +1,50 @@
+== colector
+== nodos
+
+Subscription: Nodos del cluster
+	RunTimeStatus: Active
+	LastError: 0
+	EventSources:
+		NODO1.muni.local
+			RunTimeStatus: Active
+			LastError: 0
+			LastHeartbeatTime: 2026-12-11T02:12:03.411
+		NODO2.muni.local
+			RunTimeStatus: Active
+			LastError: 0
+			LastHeartbeatTime: 2026-12-11T02:12:04.432
+		NODO3.muni.local
+			RunTimeStatus: Active
+			LastError: 0
+			LastHeartbeatTime: 2026-12-11T02:12:03.411
+		NODO4.muni.local
+			RunTimeStatus: Active
+			LastError: 0
+			LastHeartbeatTime: 2026-12-11T02:12:03.069
+		NODO5.muni.local
+			RunTimeStatus: Active
+			LastError: 0
+			LastHeartbeatTime: 2026-12-11T02:12:03.408
+		NODO6.muni.local
+			RunTimeStatus: Active
+			LastError: 0
+			LastHeartbeatTime: 2026-12-11T02:12:06.514
+
+TimeCreated         MachineName        Id
+-----------         -----------        --
+11/12/2026 02:11:40 NODO6.muni.local 1201
+11/12/2026 02:11:40 NODO6.muni.local 1674
+11/12/2026 02:11:40 NODO6.muni.local 1637
+11/12/2026 02:11:36 NODO6.muni.local 1637
+11/12/2026 02:11:36 NODO6.muni.local 1674
+
+
+
+
+Name           Length
+----           ------
+2026-12-11.log  33968
+
+
+
+FIN

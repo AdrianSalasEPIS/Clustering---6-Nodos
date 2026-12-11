@@ -1,0 +1,43 @@
+P01  inicio 11/12/2026 05:24:41
+== P-08 tres areas
+ana.quispe area ALCALDIA | entra a:  | ve en Areas: Alcaldia | correcto: False
+lucia.quispe area GERENCIA | entra a:  | ve en Areas: Gerencia Municipal | correcto: False
+carlos.mamani area RENTAS | entra a:  | ve en Areas: Rentas | correcto: False
+silvia.flores area TRAMITE | entra a:  | ve en Areas: Tramite Documentario | correcto: False
+hugo.condori area LOGISTICA | entra a:  | ve en Areas: Logistica | correcto: False
+diana.vargas area CONTABILIDAD | entra a:  | ve en Areas: Contabilidad | correcto: False
+hugo.rojas area RRHH | entra a:  | ve en Areas: Recursos Humanos | correcto: False
+carmen.chambi area URBANO | entra a:  | ve en Areas: Desarrollo Urbano | correcto: False
+rosa.ramos area REGISTROCIVIL | entra a:  | ve en Areas: Registro Civil | correcto: False
+jorge.huanca area TI | entra a:  | ve en Areas: TI | correcto: False
+== P-10 segmentacion
+172.30.30.11 ping=False puertos abiertos=[]
+172.30.40.10 ping=False puertos abiertos=[]
+172.30.50.5 ping=False puertos abiertos=[]
+172.30.50.1 ping=False puertos abiertos=[]
+172.30.60.50 ping=False puertos abiertos=[]
+== P-09 bloqueo
+hugo.condori bloqueada: True
+
+
+TimeCreated : 11/12/2026 05:48:28
+Id          : 4740
+
+
+
+desbloqueada
+== registro de bloqueos en pfSense
+2026-12-11T05:48:07 172.30.10.1 <134>Dec 11 05:48:07 filterlog[24445]: 107,,,1700000006,hn2,match,block,in,4,0x0,,128,37535,0,DF,6,tcp,52,172.30.20.51,172.30.50.1,50330,9100,0,S,3716964809,,64240,,mss
+2026-12-11T05:48:08 172.30.10.1 <134>Dec 11 05:48:08 filterlog[24445]: 107,,,1700000006,hn2,match,block,in,4,0x0,,128,37536,0,DF,6,tcp,52,172.30.20.51,172.30.50.1,50330,9100,0,S,3716964809,,64240,,mss
+2026-12-11T05:48:09 172.30.10.1 <134>Dec 11 05:48:09 filterlog[24445]: 107,,,1700000006,hn2,match,block,in,4,0x0,,80,33800,0,none,1,icmp,60,172.30.20.51,172.30.60.50,request,1,940
+2026-12-11T05:48:14 172.30.10.1 <134>Dec 11 05:48:14 filterlog[24445]: 107,,,1700000006,hn2,match,block,in,4,0x0,,80,33801,0,none,1,icmp,60,172.30.20.51,172.30.60.50,request,1,1040
+2026-12-11T05:48:18 172.30.10.1 <134>Dec 11 05:48:18 filterlog[24445]: 107,,,1700000006,hn2,match,block,in,4,0x0,,128,33802,0,DF,6,tcp,52,172.30.20.51,172.30.60.50,50331,445,0,S,1502658090,,64240,,mss
+2026-12-11T05:48:19 172.30.10.1 <134>Dec 11 05:48:19 filterlog[24445]: 107,,,1700000006,hn2,match,block,in,4,0x0,,128,33803,0,DF,6,tcp,52,172.30.20.51,172.30.60.50,50331,445,0,S,1502658090,,64240,,mss
+2026-12-11T05:48:19 172.30.10.1 <134>Dec 11 05:48:19 filterlog[24445]: 107,,,1700000006,hn2,match,block,in,4,0x0,,128,33804,0,DF,6,tcp,52,172.30.20.51,172.30.60.50,50332,3389,0,S,1445138132,,64240,,ms
+2026-12-11T05:48:21 172.30.10.1 <134>Dec 11 05:48:21 filterlog[24445]: 107,,,1700000006,hn2,match,block,in,4,0x0,,128,33805,0,DF,6,tcp,52,172.30.20.51,172.30.60.50,50332,3389,0,S,1445138132,,64240,,ms
+2026-12-11T05:48:22 172.30.10.1 <134>Dec 11 05:48:22 filterlog[24445]: 107,,,1700000006,hn2,match,block,in,4,0x0,,128,33806,0,DF,6,tcp,52,172.30.20.51,172.30.60.50,50333,3260,0,S,2241392748,,64240,,ms
+2026-12-11T05:48:23 172.30.10.1 <134>Dec 11 05:48:23 filterlog[24445]: 107,,,1700000006,hn2,match,block,in,4,0x0,,128,33807,0,DF,6,tcp,52,172.30.20.51,172.30.60.50,50333,3260,0,S,2241392748,,64240,,ms
+2026-12-11T05:48:23 172.30.10.1 <134>Dec 11 05:48:23 filterlog[24445]: 107,,,1700000006,hn2,match,block,in,4,0x0,,128,33808,0,DF,6,tcp,52,172.30.20.51,172.30.60.50,50334,9100,0,S,2943191021,,64240,,ms
+2026-12-11T05:48:24 172.30.10.1 <134>Dec 11 05:48:24 filterlog[24445]: 107,,,1700000006,hn2,match,block,in,4,0x0,,128,33809,0,DF,6,tcp,52,172.30.20.51,172.30.60.50,50334,9100,0,S,2943191021,,64240,,ms
+
+fin 05:48:38

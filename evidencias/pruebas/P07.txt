@@ -1,0 +1,75 @@
+P07  inicio 11/12/2026 05:50:32
+ARCHIVOS en NODO2: Online
+Midiendo ARCHIVOS durante 90 s. Provoque la falla ahora.
+
+Servicio Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+-------- --------- -------- -------- -----    -----    ---------        
+ARCHIVOS        64        0     25.7 05:50:59 05:51:24 CUMPLE (<= 120 s)
+ARCHIVOS en NODO1: Online
+Midiendo ARCHIVOS durante 90 s. Provoque la falla ahora.
+
+Servicio Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+-------- --------- -------- -------- -----    -----    ---------        
+ARCHIVOS        71        0     20.1 05:52:33 05:52:53 CUMPLE (<= 120 s)
+tramite en NODO3: Online
+Midiendo TRAMITE durante 90 s. Provoque la falla ahora.
+
+Servicio Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+-------- --------- -------- -------- -----    -----    ---------        
+TRAMITE         83        1      8.6 05:54:12 05:54:21 CUMPLE (<= 120 s)
+tramite en NODO2: Online
+Midiendo TRAMITE durante 90 s. Provoque la falla ahora.
+
+Servicio Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+-------- --------- -------- -------- -----    -----    ---------        
+TRAMITE         82        2     10.1 05:55:48 05:55:58 CUMPLE (<= 120 s)
+SQLMUNI en NODO4: Online
+Midiendo SQL durante 90 s. Provoque la falla ahora.
+
+Servicio Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+-------- --------- -------- -------- -----    -----    ---------        
+SQL             82       17     24.8 05:57:25 05:57:50 CUMPLE (<= 120 s)
+SQLMUNI en NODO3: Online
+Midiendo SQL durante 90 s. Provoque la falla ahora.
+
+Servicio Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+-------- --------- -------- -------- -----    -----    ---------        
+SQL             82        7     15.6 05:59:01 05:59:16 CUMPLE (<= 120 s)
+intranet en NODO5: Online
+Midiendo INTRANET durante 90 s. Provoque la falla ahora.
+
+Servicio Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+-------- --------- -------- -------- -----    -----    ---------        
+INTRANET        82        2     10.2 06:00:36 06:00:46 CUMPLE (<= 120 s)
+intranet en NODO4: Online
+Midiendo INTRANET durante 90 s. Provoque la falla ahora.
+
+Servicio Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+-------- --------- -------- -------- -----    -----    ---------        
+INTRANET        83        1      8.4 06:02:11 06:02:20 CUMPLE (<= 120 s)
+DHCPMUNI en NODO6: Online
+Midiendo DHCP durante 90 s. Provoque la falla ahora.
+
+Servicio Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+-------- --------- -------- -------- -----    -----    ---------        
+DHCP            84        4       10 06:03:45 06:03:55 CUMPLE (<= 120 s)
+DHCPMUNI en NODO5: Online
+Midiendo DHCP durante 90 s. Provoque la falla ahora.
+
+Servicio Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+-------- --------- -------- -------- -----    -----    ---------        
+DHCP            84        4       10 06:05:21 06:05:31 CUMPLE (<= 120 s)
+IMPRESION en NODO1: Online
+Midiendo IMPRESION durante 90 s. Provoque la falla ahora.
+
+Servicio  Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+--------  --------- -------- -------- -----    -----    ---------        
+IMPRESION        69        0     22.1 06:06:57 06:07:19 CUMPLE (<= 120 s)
+IMPRESION en NODO6: Online
+Midiendo IMPRESION durante 90 s. Provoque la falla ahora.
+
+Servicio  Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+--------  --------- -------- -------- -----    -----    ---------        
+IMPRESION        69        0     21.6 06:08:32 06:08:54 CUMPLE (<= 120 s)
+
+fin 06:09:44

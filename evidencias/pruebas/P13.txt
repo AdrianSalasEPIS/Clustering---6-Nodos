@@ -1,0 +1,21 @@
+P-13 Alerta de caida por correo. 11/12/2026
+Corte de energia de NODO4 (Stop-VM -TurnOff): 10:52:54
+Correo de la caida aceptado por el servidor de correo: 10:53:24 (30 s despues del corte)
+intranet paso de NODO4 a NODO5: registrado 10:53:34
+NODO4 volvio: 10:55:18
+
+Registro de SRV-DC (C:\Registros\alertas.log):
+2026-12-11T10:53:18 ALERTA: caida detectada | Nodo NODO4: Up -> Down
+Hora: 11/12/2026 10:53:17
+2026-12-11T10:53:24 correo enviado
+2026-12-11T10:53:34 Cambio de estado | Rol intranet: Online en NODO4 -> Online en NODO5
+Hora: 11/12/2026 10:53:34
+2026-12-11T10:53:36 correo enviado
+2026-12-11T10:55:18 Cambio de estado | Nodo NODO4: Down -> Up
+Hora: 11/12/2026 10:55:18
+2026-12-11T10:55:21 correo enviado
+2026-12-11T10:55:41 Cambio de estado | Rol intranet: Online en NODO5 -> Online en NODO4
+Hora: 11/12/2026 10:55:41
+2026-12-11T10:55:43 correo enviado
+
+Recepcion: el usuario confirmo que llegaron los correos de prueba, caida detectada y cambio de estado.

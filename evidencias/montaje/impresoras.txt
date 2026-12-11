@@ -1,0 +1,21 @@
+IMPRESORAS iniciado
+IMPRESORAS responde como IMPRESORAS a los 170 s
+
+IPAddress    PrefixOrigin
+---------    ------------
+172.30.60.59       Manual
+172.30.60.58       Manual
+172.30.60.57       Manual
+172.30.60.56       Manual
+172.30.60.55       Manual
+172.30.60.54       Manual
+172.30.60.53       Manual
+172.30.60.52       Manual
+172.30.60.51       Manual
+172.30.60.50         Dhcp
+127.0.0.1       WellKnown
+
+
+
+puerto: False
+FIN

@@ -1,0 +1,20 @@
+P02  inicio 11/12/2026 05:48:38
+usuario: muni\carlos.mamani
+intranet: 200
+formulario: 200
+registro: 200 http://tramite/Detalle/26
+se muestra en la web: True
+{"web":"NODO2","sql":"NODO3","expedientes":26,"hora":"2026-12-11T05:48:40.7697874-05:00"}
+filas en la base: 1
+
+
+Numero       : EXP-2026-00026
+Solicitante  : Usuario de Prueba
+Asunto       : Prueba P-02 20261211 054838
+Estado       : Registrado
+FechaIngreso : 11/12/2026 05:48:40
+
+
+
+
+fin 05:49:07

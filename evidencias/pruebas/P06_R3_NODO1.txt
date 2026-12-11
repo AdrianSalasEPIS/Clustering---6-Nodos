@@ -1,0 +1,25 @@
+Ronda 3, NODO1, 11/12/2026 07:31:26
+sin energia a las 07:31:55
+Midiendo ARCHIVOS, TRAMITE, SQL, INTRANET, DHCP, IMPRESION durante 150 s. Provoque la falla ahora.
+
+Servicio  Consultas Fallidas CorteSeg Desde    Hasta    Resultado        
+--------  --------- -------- -------- -----    -----    ---------        
+ARCHIVOS        122        0       28 07:31:56 07:32:24 CUMPLE (<= 120 s)
+TRAMITE         148        0        0                   CUMPLE (<= 120 s)
+SQL             148        0        0                   CUMPLE (<= 120 s)
+INTRANET        149        0        0                   CUMPLE (<= 120 s)
+DHCP            149        0        0                   CUMPLE (<= 120 s)
+IMPRESION       121        0     23.5 07:31:38 07:32:02 CUMPLE (<= 120 s)
+
+
+archivo abierto durante la caida: 110 lineas escritas, 0 errores, 110 lineas guardadas
+ARCHIVOS en NODO2: Online
+DHCPMUNI en NODO5: Online
+IMPRESION en NODO6: Online
+intranet en NODO4: Online
+SQLMUNI en NODO3: Online
+tramite en NODO2: Online
+CPU: NODO3 0%, NODO2 4%, NODO6 17%, NODO5 2%, NODO4 0%
+NODO1 de regreso: Down
+reingreso en 525 s
+
