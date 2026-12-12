@@ -51,19 +51,43 @@ $('#btn-busca').addEventListener('click',abre);en.addEventListener('input',pinta
 en.addEventListener('keydown',function(e){var a=$$('ul a',bu);if(e.key==='Enter'&&a[sel]){e.preventDefault();a[sel].click()}if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(!a.length)return;a[sel].classList.remove('sel');sel=(sel+(e.key==='ArrowDown'?1:-1)+a.length)%a.length;a[sel].classList.add('sel');a[sel].scrollIntoView({block:'nearest'})}});
 document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(!document.querySelector('dialog[open]'))abre()}});
 
-/* tablero */
+/* tablero: respaldos según Set-ClusterOwnerNode; tiempos de P06_R1..R3 */
 var tb=$('#tablero');if(tb){
- var N={1:['Archivos',2,'26,4 y 28,0',26.6],2:['Trámite',3,'38,0 y 46,2',40.7],3:['Base de datos',4,'38,5 y 67,9',47.3],4:['Intranet',5,'28,2 y 81,8',28.3],5:['DHCP',6,'32,6 y 35,3',32.6],6:['Impresión',1,'38,9 y 41,7',40.1]};
- var nodo=function(i){return $('[data-n="'+i+'"]',tb)},serv={},caido=0,tarea=0,reloj=$('.r',tb),msg=$('.tab-p p',tb),rein=$('.tab-p button',tb),lento=matchMedia('(prefers-reduced-motion:reduce)').matches;
- for(var i=1;i<7;i++)serv[i]=$('.serv span',nodo(i));
- var inicial=msg.textContent;
- var mueve=function(s,d){var a=s.getBoundingClientRect();$('.serv',d).appendChild(s);var b=s.getBoundingClientRect();if(!lento&&s.animate)s.animate([{transform:'translate('+(a.left-b.left)+'px,'+(a.top-b.top)+'px)'},{transform:'none'}],{duration:600,easing:'cubic-bezier(.2,.8,.2,1)'})};
- var normal=function(){cancelAnimationFrame(tarea);for(var i=1;i<7;i++){var n=nodo(i);n.classList.remove('off','rec');n.setAttribute('aria-pressed','false');$('.e',n).textContent='En servicio';if(serv[i].parentNode!==$('.serv',n))mueve(serv[i],n);serv[i].classList.remove('mov')}caido=0;reloj.textContent='';msg.textContent=inicial;rein.hidden=true;$('#votos').textContent='7 de 7'};
- var cae=function(i){if(caido)normal();caido=i;var d=N[i],n=nodo(i),r=nodo(d[1]);n.classList.add('off');n.setAttribute('aria-pressed','true');$('.e',n).textContent='Sin energía';$('#votos').textContent='6 de 7';serv[i].classList.add('mov');rein.hidden=false;
-  msg.textContent='NODO'+i+' se apagó. El clúster detecta la falla y busca otro nodo.';var t0=performance.now(),dur=lento?1:2600;
-  var paso=function(t){var k=Math.min(1,(t-t0)/dur);reloj.textContent=(d[3]*k).toFixed(1).replace('.',',')+' s';if(k<1){tarea=requestAnimationFrame(paso);return}
-   mueve(serv[i],r);r.classList.add('rec');$('.e',r).textContent='Atiende dos servicios';msg.textContent=d[0]+' ya funciona en NODO'+d[1]+'. En las pruebas reales tardó entre '+d[2]+' segundos.'};tarea=requestAnimationFrame(paso)};
- tb.addEventListener('click',function(e){var n=e.target.closest('[data-n]');if(n){+n.dataset.n===caido?normal():cae(+n.dataset.n)}else if(e.target===rein)normal()})}
+ var S={1:['Archivos',[1,2,3],'26,4 y 28,0',26.6],2:['Trámite',[2,3,4],'38,0 y 46,2',40.7],3:['Base de datos',[3,4],'38,5 y 67,9',47.3],4:['Intranet',[4,5,6],'28,2 y 81,8',28.3],5:['DHCP',[5,6,1],'32,6 y 35,3',32.6],6:['Impresión',[6,1,2],'38,9 y 41,7',40.1]};
+ /* casos con dos nodos fuera que ocurrieron en la ronda 3 (el primero estaba en cuarentena) */
+ var R3={'1>2':[38,'Archivos volvió en 26,3 s y Trámite en 38,0 s'],'1>3':[47.3,'Base de datos volvió en 47,3 s'],'1>4':[81.8,'Intranet volvió en 81,8 s'],'5>6':[38.9,'DHCP volvió en 32,6 s e Impresión en 38,9 s']};
+ var K=[1,2,3,4,5,6],nodo=function(i){return $('[data-n="'+i+'"]',tb)},chip={},on={},loc={},par={},recien={},tarea=0,fin=null,reloj=$('.r',tb),msg=$('.tab-p p',tb),rein=$('.tab-p button',tb),lento=matchMedia('(prefers-reduced-motion:reduce)').matches,inicial=msg.textContent;
+ K.forEach(function(i){chip[i]=$('.serv span',nodo(i));on[i]=true;loc[i]=i});
+ var caidos=function(){return K.filter(function(i){return !on[i]})},hay=function(){return 7-caidos().length>=4};
+ var libre=function(s){return S[s][1].filter(function(n){return on[n]})[0]||0};
+ var junta=function(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' y '+a[a.length-1]};
+ var pinta=function(){var v=7-caidos().length;$('#votos').textContent=v+' de 7';$('#quorum').classList.toggle('mal',v<4);
+  K.forEach(function(s){var d=$('.serv',nodo(loc[s])),c=chip[s];if(c.parentNode!==d){var a=c.getBoundingClientRect();d.appendChild(c);var b=c.getBoundingClientRect();if(!lento&&c.animate)c.animate([{transform:'translate('+(a.left-b.left)+'px,'+(a.top-b.top)+'px)'},{transform:'none'}],{duration:600,easing:'cubic-bezier(.2,.8,.2,1)'})}
+   c.className=par[s]?'par':loc[s]!==s?'mov':''});
+  K.forEach(function(i){var n=nodo(i),q=K.filter(function(s){return loc[s]===i&&!par[s]}).length;n.classList.toggle('off',!on[i]);n.classList.toggle('rec',!!recien[i]);n.setAttribute('aria-pressed',String(!on[i]));n.setAttribute('aria-label',(on[i]?'Apagar':'Encender')+' NODO'+i);
+   $('.e',n).textContent=!on[i]?'Apagado':!hay()?'Detenido':q===0?'Sin servicios':q===1?'En servicio':'Atiende '+q+' servicios'});
+  rein.hidden=!caidos().length&&K.every(function(s){return loc[s]===s})};
+ var anima=function(seg,f){fin=f;reloj.textContent='';var t0=performance.now(),dur=lento?1:seg?2600:1100;var paso=function(t){var k=Math.min(1,Math.max(0,(t-t0)/dur));if(seg)reloj.textContent=(seg*k).toFixed(1).replace('.',',')+' s';if(k<1)tarea=requestAnimationFrame(paso);else if(fin===f)termina()};tarea=requestAnimationFrame(paso);setTimeout(function(){if(fin===f){if(seg)reloj.textContent=seg.toFixed(1).replace('.',',')+' s';termina()}},dur+150)};
+ var termina=function(){if(fin){var f=fin;fin=null;cancelAnimationFrame(tarea);f()}};
+ var reubica=function(){var mov=[],sin=[];recien={};K.forEach(function(s){if(!hay()){par[s]=1;return}if(on[loc[s]]){par[s]=0;return}var d=libre(s);if(d){loc[s]=d;par[s]=0;recien[d]=1;mov.push(s)}else{par[s]=1;sin.push(s)}});return{m:mov,s:sin}};
+ var texto=function(m){return m.map(function(s){return S[s][0]+' pasa a NODO'+loc[s]}).join('. ')};
+ var apaga=function(i){
+  var antes=caidos(),casa=K.every(function(s){return loc[s]===s}),caso=antes.length===1&&R3[antes[0]+'>'+i],prev=caso&&K.every(function(s){return loc[s]===(s===antes[0]?libre(s):s)}),afect=K.filter(function(s){return loc[s]===i&&!par[s]});
+  on[i]=false;recien={};afect.forEach(function(s){par[s]=1});
+  if(!hay()){reubica();pinta();reloj.textContent='';msg.textContent='Quedan 3 votos de 7. Si los cuatro nodos caen a la vez no hay mayoría, y el clúster se detiene para proteger los datos.';return}
+  var uno=!antes.length&&casa;pinta();
+  if(!afect.length){msg.textContent='NODO'+i+' se apagó, pero no atendía ningún servicio.';reloj.textContent='';return}
+  msg.textContent='NODO'+i+' se apagó. El clúster detecta la falla y busca el siguiente respaldo.';
+  anima(uno?S[i][3]:prev?caso[0]:0,function(){var r=reubica();pinta();var t;
+   if(uno){t=S[i][0]+' ya funciona en NODO'+loc[i]+'. En las pruebas tardó entre '+S[i][2]+' segundos.';if(i===3)t+=' Trámite también esperó, porque usa la base de datos.'}
+   else if(prev)t=texto(r.m)+'. Ocurrió así en la tercera ronda: '+caso[1]+'.';
+   else{t=r.m.length?texto(r.m)+'.':'';if(r.s.length)t+=(t?' ':'')+junta(r.s.map(function(s){return S[s][0]}))+(r.s.length>1?' quedan':' queda')+' sin servicio: '+(r.s.length>1?'sus respaldos están apagados.':'sus nodos '+junta(S[r.s[0]][1])+' están apagados.');if(r.s.indexOf(3)>=0&&!par[2])t+=' Trámite abre, pero sin datos.';if(r.m.length)t+=' Es lo configurado; no se midió el tiempo.'}
+   msg.textContent=t})};
+ var enciende=function(i){var sin=hay();on[i]=true;var r=reubica();reloj.textContent='';
+  var t='NODO'+i+' volvió y recupera su voto.';if(!sin&&hay())t+=' Hay mayoría otra vez y los servicios arrancan.';else if(r.m.length)t+=' '+texto(r.m)+'.';
+  if(K.some(function(s){return loc[s]!==s&&on[s]}))t+=' Los servicios no regresan solos: el administrador los devuelve.';pinta();msg.textContent=t};
+ tb.addEventListener('click',function(e){var n=e.target.closest('[data-n]');if(n){termina();var i=+n.dataset.n;on[i]?apaga(i):enciende(i)}
+  else if(e.target===rein){termina();K.forEach(function(i){on[i]=true;loc[i]=i;par[i]=0});recien={};reloj.textContent='';msg.textContent=inicial;pinta()}});pinta()}
 
 /* pruebas */
 var pr=$$('.pdet');if(pr.length){var ir=function(){var h=decodeURIComponent(location.hash.slice(1)),x=pr.filter(function(p){return p.id===h})[0];var el=x||pr[0];pr.forEach(function(p){p.hidden=p!==el});$$('.pru nav a').forEach(function(a){a.hash==='#'+el.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});if(x)$('#pruebas').scrollIntoView()};addEventListener('hashchange',ir);ir()}
