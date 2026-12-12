@@ -17,7 +17,7 @@ La municipalidad es un caso de estudio: su nombre se reserva y todos los usuario
 |---|---|---|
 | I | Informe de revisión bibliográfica, antecedentes y tecnologías | [investigacion/informe.pdf](investigacion/informe.pdf) |
 | I | Matriz de análisis de fuentes | [investigacion/matriz_revision.xlsx](investigacion/matriz_revision.xlsx) |
-| I | Artículos y bibliografía en APA 7 | [investigacion/articulos](investigacion/articulos) y [lista de referencias](https://adriansalasepis.github.io/Clustering---6-Nodos/fuentes.html) |
+| I | Artículos y bibliografía en APA 7 | [investigacion/articulos](investigacion/articulos) y [lista de referencias](https://adriansalasepis.github.io/Clustering---6-Nodos/web/fuentes.html) |
 | II | Documento de diseño | [diseno/Documento_Tecnico_Cluster_6_Nodos_II_Unidad.pdf](diseno/Documento_Tecnico_Cluster_6_Nodos_II_Unidad.pdf) |
 | II | Requerimientos, arquitectura y red | [requerimientos](diseno/requerimientos) y [arquitectura](diseno/arquitectura) |
 | II | Diagramas de arquitectura, red, despliegue y seguridad | [diseno/diagramas](diseno/diagramas) |
@@ -59,7 +59,7 @@ La municipalidad es un caso de estudio: su nombre se reserva y todos los usuario
 │   ├── usuario/
 │   └── tecnico/
 ├── presentacion/
-├── index.html, evidencias.html, fuentes.html, img/   Sitio web
+├── index.html, web/      Sitio web
 └── README.md
 ```
 
