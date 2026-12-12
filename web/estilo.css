@@ -180,3 +180,5 @@ ul.col{columns:2 340px;font-size:14.5px}ul.l{overflow-wrap:anywhere}
 .pdet .g img{margin:0 auto}.pdet .g button{background:#0a0f0d}
 .nodo.det{background:#0c362b}.nodo.det .n::after{background:var(--ambar)}
 #leyenda{margin:12px 0 0;font-size:13.5px;color:#d3e5de}#leyenda span{color:#f0a296;text-decoration:line-through;box-shadow:inset 0 0 0 1px #a8675d;border-radius:6px;padding:2px 8px;margin-right:6px}
+.testigo{margin:10px 0 0;max-width:none;border:1px solid #2b6f5b;border-radius:10px;padding:8px 34px 8px 12px;font-size:13px!important;position:relative}.testigo b{color:#fff;margin-right:6px}
+.testigo::after{content:"";position:absolute;right:12px;top:50%;margin-top:-4px;width:9px;height:9px;border-radius:50%;background:#6fe0b8}

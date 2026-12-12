@@ -71,10 +71,11 @@ var tb=$('#tablero');if(tb){
  var termina=function(){if(fin){var f=fin;fin=null;cancelAnimationFrame(tarea);f()}};
  var reubica=function(){var mov=[],sin=[];recien={};K.forEach(function(s){if(!hay()){par[s]=1;return}if(on[loc[s]]){par[s]=0;return}var d=libre(s);if(d){loc[s]=d;par[s]=0;recien[d]=1;mov.push(s)}else{par[s]=1;sin.push(s)}});return{m:mov,s:sin}};
  var texto=function(m){return m.map(function(s){return S[s][0]+' pasa a NODO'+loc[s]}).join('. ')};
+ var sinMayoria=function(){var c=caidos().length;return c===6?'Los seis nodos están apagados. Solo queda el voto del disco testigo, que no atiende servicios.':c===4?'Quedan 3 votos de 7. Si los cuatro nodos caen a la vez no hay mayoría, y el clúster se detiene para proteger los datos.':'Con cinco nodos apagados quedan 2 votos de 7. El clúster sigue detenido.'};
  var apaga=function(i){
   var antes=caidos(),casa=K.every(function(s){return loc[s]===s}),caso=antes.length===1&&R3[antes[0]+'>'+i],prev=caso&&K.every(function(s){return loc[s]===(s===antes[0]?libre(s):s)}),afect=K.filter(function(s){return loc[s]===i&&!par[s]});
   on[i]=false;recien={};afect.forEach(function(s){par[s]=1});
-  if(!hay()){reubica();pinta();reloj.textContent='';msg.textContent='Quedan 3 votos de 7. Si los cuatro nodos caen a la vez no hay mayoría, y el clúster se detiene para proteger los datos.';return}
+  if(!hay()){reubica();pinta();reloj.textContent='';msg.textContent=sinMayoria();return}
   var uno=!antes.length&&casa;pinta();
   if(!afect.length){msg.textContent='NODO'+i+' se apagó, pero no atendía ningún servicio.';reloj.textContent='';return}
   msg.textContent='NODO'+i+' se apagó. El clúster detecta la falla y busca el siguiente respaldo.';
@@ -84,8 +85,8 @@ var tb=$('#tablero');if(tb){
    else{t=r.m.length?texto(r.m)+'.':'';if(r.s.length)t+=(t?' ':'')+junta(r.s.map(function(s){return S[s][0]}))+(r.s.length>1?' quedan':' queda')+' sin servicio: '+(r.s.length>1?'sus respaldos están apagados.':'sus nodos '+junta(S[r.s[0]][1])+' están apagados.');if(r.s.indexOf(3)>=0&&!par[2])t+=' Trámite abre, pero sin datos.';if(r.m.length)t+=' Es lo configurado; no se midió el tiempo.'}
    msg.textContent=t})};
  var enciende=function(i){var sin=hay();on[i]=true;var r=reubica();reloj.textContent='';
-  var t='NODO'+i+' volvió y recupera su voto.';if(!sin&&hay())t+=' Hay mayoría otra vez y los servicios arrancan.';else if(r.m.length)t+=' '+texto(r.m)+'.';
-  if(K.some(function(s){return loc[s]!==s&&on[s]}))t+=' Los servicios no regresan solos: el administrador los devuelve.';pinta();msg.textContent=t};
+  var t='NODO'+i+' volvió y recupera su voto.';if(!hay())t+=' Quedan '+(7-caidos().length)+' votos de 7 y '+(caidos().length===4?'falta 1':'faltan '+(caidos().length-3))+' para que el clúster arranque.';else if(!sin)t+=' Hay mayoría otra vez y los servicios arrancan.';else if(r.m.length)t+=' '+texto(r.m)+'.';
+  if(hay()&&K.some(function(s){return loc[s]!==s&&on[s]}))t+=' Los servicios no regresan solos: el administrador los devuelve.';pinta();msg.textContent=t};
  tb.addEventListener('click',function(e){var n=e.target.closest('[data-n]');if(n){termina();var i=+n.dataset.n;on[i]?apaga(i):enciende(i)}
   else if(e.target===rein){termina();K.forEach(function(i){on[i]=true;loc[i]=i;par[i]=0});recien={};reloj.textContent='';msg.textContent=inicial;pinta()}});pinta()}
 
