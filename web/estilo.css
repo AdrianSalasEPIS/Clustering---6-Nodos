@@ -178,3 +178,5 @@ ul.col{columns:2 340px;font-size:14.5px}ul.l{overflow-wrap:anywhere}
 #quorum.mal,#quorum.mal b{color:#f0a296}
 .tab-p{min-height:96px}.tab-c{flex-wrap:wrap}
 .pdet .g img{margin:0 auto}.pdet .g button{background:#0a0f0d}
+.nodo.det{background:#0c362b}.nodo.det .n::after{background:var(--ambar)}
+#leyenda{margin:12px 0 0;font-size:13.5px;color:#d3e5de}#leyenda span{color:#f0a296;text-decoration:line-through;box-shadow:inset 0 0 0 1px #a8675d;border-radius:6px;padding:2px 8px;margin-right:6px}

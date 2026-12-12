@@ -64,9 +64,9 @@ var tb=$('#tablero');if(tb){
  var pinta=function(){var v=7-caidos().length;$('#votos').textContent=v+' de 7';$('#quorum').classList.toggle('mal',v<4);
   K.forEach(function(s){var d=$('.serv',nodo(loc[s])),c=chip[s];if(c.parentNode!==d){var a=c.getBoundingClientRect();d.appendChild(c);var b=c.getBoundingClientRect();if(!lento&&c.animate)c.animate([{transform:'translate('+(a.left-b.left)+'px,'+(a.top-b.top)+'px)'},{transform:'none'}],{duration:600,easing:'cubic-bezier(.2,.8,.2,1)'})}
    c.className=par[s]?'par':loc[s]!==s?'mov':''});
-  K.forEach(function(i){var n=nodo(i),q=K.filter(function(s){return loc[s]===i&&!par[s]}).length;n.classList.toggle('off',!on[i]);n.classList.toggle('rec',!!recien[i]);n.setAttribute('aria-pressed',String(!on[i]));n.setAttribute('aria-label',(on[i]?'Apagar':'Encender')+' NODO'+i);
-   $('.e',n).textContent=!on[i]?'Apagado':!hay()?'Detenido':q===0?'Sin servicios':q===1?'En servicio':'Atiende '+q+' servicios'});
-  rein.hidden=!caidos().length&&K.every(function(s){return loc[s]===s})};
+  K.forEach(function(i){var n=nodo(i),q=K.filter(function(s){return loc[s]===i&&!par[s]}).length;n.classList.toggle('off',!on[i]);n.classList.toggle('rec',!!recien[i]);n.classList.toggle('det',on[i]&&!hay());n.setAttribute('aria-pressed',String(!on[i]));n.setAttribute('aria-label',(on[i]?'Apagar':'Encender')+' NODO'+i);
+   $('.e',n).textContent=!on[i]?'Apagado':!hay()?'Encendido, sin clúster':q===0?'Sin servicios':q===1?'En servicio':'Atiende '+q+' servicios'});
+  $('#leyenda').hidden=!K.some(function(s){return par[s]});rein.hidden=!caidos().length&&K.every(function(s){return loc[s]===s})};
  var anima=function(seg,f){fin=f;reloj.textContent='';var t0=performance.now(),dur=lento?1:seg?2600:1100;var paso=function(t){var k=Math.min(1,Math.max(0,(t-t0)/dur));if(seg)reloj.textContent=(seg*k).toFixed(1).replace('.',',')+' s';if(k<1)tarea=requestAnimationFrame(paso);else if(fin===f)termina()};tarea=requestAnimationFrame(paso);setTimeout(function(){if(fin===f){if(seg)reloj.textContent=seg.toFixed(1).replace('.',',')+' s';termina()}},dur+150)};
  var termina=function(){if(fin){var f=fin;fin=null;cancelAnimationFrame(tarea);f()}};
  var reubica=function(){var mov=[],sin=[];recien={};K.forEach(function(s){if(!hay()){par[s]=1;return}if(on[loc[s]]){par[s]=0;return}var d=libre(s);if(d){loc[s]=d;par[s]=0;recien[d]=1;mov.push(s)}else{par[s]=1;sin.push(s)}});return{m:mov,s:sin}};
